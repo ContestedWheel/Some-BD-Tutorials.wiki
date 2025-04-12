@@ -1,6 +1,6 @@
 # Spawning
 
-### [Custom spawn messages]()
+### [Custom spawn messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-spawn-messages)
 
 ### [Changing wrong name and caught messages]()
 
