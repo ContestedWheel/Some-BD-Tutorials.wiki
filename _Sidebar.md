@@ -10,6 +10,10 @@
 
 ### [Changing fonts of a card]()
 
+# Custom Commands
+
+### [Add any commands]()
+
 # Other
 
 ### [Installing Ballsdex using Docker]()
