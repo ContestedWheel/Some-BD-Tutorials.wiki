@@ -12,7 +12,7 @@
 
 # Custom Commands
 
-### [Add any commands]()
+### [Some custom commands you may like]()
 
 # Other
 
