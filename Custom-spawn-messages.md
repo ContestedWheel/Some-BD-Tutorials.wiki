@@ -141,9 +141,6 @@ It should look like this:
 
 7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin balls spawn` to spawn a ball.
 
-> [!NOTE]  
-> You do not have to do `docker compose restart` every time you add a new spawn message, doing `b.reload countryballs` will work too.
-
 That is all for this tutorial. Once again, credits to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages.
 
 
