@@ -1,21 +1,19 @@
-# Ballsdex
+# Spawning
 
-### [Installing Ballsdex](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Installing-Ballsdex)
+### [Custom spawn messages]()
 
-### [Dockerless install (for advanced users!)](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Installing-Ballsdex-without-Docker)
+### [Changing wrong name and caught messages]()
 
-# Admin panel
+# Balls
 
-### [Getting started with the admin panel](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Using-the-new-admin-panel)
+### [Removing HP and Attack]()
 
-### [Rarity mechanism](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Rarity-mechanism)
-
-### [Exposing to the internet](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Serving-the-admin-panel-online)
+### [Changing fonts of a card]()
 
 # Other
 
-### [Migrating to a git install](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Migrating-to-a-git-install)
+### [Installing Ballsdex using Docker]()
 
-### [Migrating from Windows to WSL](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Migrating-from-Windows-to-WSL)
+### [Changing localhost port]()
 
-### [Backups and transfers](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Backing-up-and-restoring-data)
+### [How to run eval commands on versions 2.25 and above]()
