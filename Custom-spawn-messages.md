@@ -66,7 +66,7 @@ Once you replace the line, it should look like this:
 
 4. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
 
-5. Restart the bot using `docker compose restart`. Once it's back up, make sure the message works by using `/admin balls spawn` to spawn a ball.
+5. Restart the bot using `docker compose restart`. Once it's back up, make sure the message works by using `/admin countryballs spawn` to spawn a ball.
 
 > [!IMPORTANT]
 > If you get `"An error occured when running the command. Contact support if this persists."`, you most likely didn't replace the line correctly. Check this by opening `countryball.py` and look for any errors you have possibly made trying to replace the line.
@@ -150,7 +150,7 @@ It should look like this:
 
 6. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
 
-7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin balls spawn` to spawn a ball.
+7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin countryballs spawn` to spawn a ball.
 
 That is all for this tutorial. Once again, credits to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages.
 
