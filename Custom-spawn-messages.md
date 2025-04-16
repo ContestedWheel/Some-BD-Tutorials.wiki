@@ -6,7 +6,7 @@ You may have seen some dexes that have one custom spawn message or even multiple
 
 You will see the following files:
 
-![image](https://github.com/user-attachments/assets/af14ec42-8bb4-4814-9292-99a10824412a)
+![image](https://github.com/user-attachments/assets/f6b7d8f4-0022-41d9-97ed-c48739f67b88)
 
 2. Open `countryball.py` in your text editor and scroll down until you see this part (or go to line 206):
 
