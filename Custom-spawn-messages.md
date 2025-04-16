@@ -105,10 +105,21 @@ spawnmsglist = [
 
 4. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
 
-5. Open `countryball.py` and import the spawn message list in the code by using:
+5. Open `countryball.py` and import the spawn message list by using this below:
 
 ```py
 from ballsdex.packages.countryballs.spawnmsgs import spawnmsglist
+```
+
+It should look like this:
+```py
+from ballsdex.packages.countryballs.spawnmsgs import spawnmsglist
+from ballsdex.settings import settings
+
+if TYPE_CHECKING:
+    from ballsdex.core.bot import BallsDexBot
+
+log = logging.getLogger("ballsdex.packages.countryballs")
 ```
 
 Then, scroll down to line 206 and replace `f"A wild {settings.collectible_name} appeared!",` with `(random.choice(spawnmsglist)),`
