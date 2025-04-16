@@ -6,7 +6,7 @@
 
 # Balls
 
-### [Removing HP and Attack]()
+### [Removing HP and Attack](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Removing-HP-and-Attack)
 
 ### [Changing fonts of a card]()
 
