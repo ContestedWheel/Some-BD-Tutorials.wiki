@@ -5,7 +5,7 @@ Have you seen dexes that have no mention of HP and attack and only show ball ID 
 We have plenty of files to edit, so let's break them down by location in your bot folder.
 
 > [!CAUTION]
-> If you edit or remove **any** of the files incorrectly, you might have a complicated error. I will show as many examples here to not let you do so.
+> If you edit **any** of the files incorrectly, you might have a complicated error. I will show as many examples here to not let you do so.
 
 # core: models.py
 
