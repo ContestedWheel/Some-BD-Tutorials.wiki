@@ -100,7 +100,7 @@ spawnmsglist = [
 > If you want to add a new spawn message, look at the gif I made below to help you. **Make sure you add a comma at the end of each spawn message you add, or you will get an error.**
 
 
-![spawn](https://github.com/user-attachments/assets/43fd2cac-6f0f-476b-8f0f-bfc064b2c4b2)
+![spawn](https://github.com/user-attachments/assets/a3cdcedc-2b2e-4310-a86e-eff5142e7a1d)
 
 
 4. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
