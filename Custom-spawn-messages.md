@@ -154,6 +154,8 @@ It should look like this:
 
 That is all for this tutorial. Once again, credits to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages.
 
+If you have any errors, [join the Discord server by clicking this blue text and create a ticket under the "Ask a question" category.](https://discord.gg/F3eGhQXara)
+
 
 
 
