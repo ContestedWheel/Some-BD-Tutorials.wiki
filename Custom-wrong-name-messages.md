@@ -125,5 +125,3 @@ It should look like this:
 7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin countryballs spawn` to spawn a ball.
 
 Yet again, thanks to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages, I just edited it so that you could do the same whenever you get a wrong name.
-
-If you have any errors, [join the Discord server by clicking this blue text and create a ticket under the "Ask a question" category.](https://discord.gg/F3eGhQXara)
