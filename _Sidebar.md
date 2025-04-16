@@ -2,7 +2,7 @@
 
 ### [Custom spawn messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-spawn-messages)
 
-### [Custom wrong name messages]()
+### [Custom wrong name messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-wrong-name-messages)
 
 # Balls
 
