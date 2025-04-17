@@ -12,7 +12,7 @@
 
 # Custom Commands
 
-### [Some custom commands you may like]()
+### [Some custom commands you may like](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Some-custom-commands-you-may-like)
 
 # Other
 
