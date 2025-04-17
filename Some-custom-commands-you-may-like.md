@@ -55,7 +55,7 @@ Here is what Nixter's rarity command looks like:
 # Inspect command
 
 > [!IMPORTANT]  
-> In order for this command to work properly, you will need to import "Ball" into the code. [Click here for a quick tutorial on how to import]()
+> In order for this command to work properly, you will need to import "Ball" into the code. [Click here for a quick tutorial on how to import](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Some-custom-commands-you-may-like#importing)
 
 This command is made by [Nixter](https://github.com/itsjruntime/) and allows you to view information of a ball without having the ball itself.
 
