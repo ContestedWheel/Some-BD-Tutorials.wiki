@@ -21,11 +21,15 @@ credits_font = ImageFont.truetype(str(SOURCES_PATH / "arial.ttf"), 40)
 
 These lines are self explanatory, but just in case you don't get them:
 
-`title_font` is the font of your ball's short name at the top of the card.
-`capacity_name_font` is the font of your ball's ability name.
-`capacity_description_font` is the font of your ball's ability description.
-`stats_font` is the font of the text that shows you how much HP and attack your ball has.
-`credits_font` is the font of the "Created by: El Laggron" and "Artwork author:" text.
+- `title_font` is the font of your ball's short name at the top of the card.
+
+- `capacity_name_font` is the font of your ball's ability name.
+
+- `capacity_description_font` is the font of your ball's ability description.
+
+- `stats_font` is the font of the text that shows you how much HP and attack your ball has.
+
+- `credits_font` is the font of the "Created by: El Laggron" and "Artwork author:" text.
 
 
 # Downloading fonts and placing them inside the code
