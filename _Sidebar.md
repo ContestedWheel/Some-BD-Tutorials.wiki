@@ -8,7 +8,7 @@
 
 ### [Removing HP and Attack](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Removing-HP-and-Attack)
 
-### [Changing fonts of a card]()
+### [Changing fonts of a card](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Changing-fonts-of-a-card)
 
 # Custom Commands
 
