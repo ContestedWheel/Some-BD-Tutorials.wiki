@@ -36,6 +36,16 @@ Once you replace the line, it should look like this:
             )
 ```
 
+If you want the message to say what the player typed to get the wrong name, use `{self.name.value}`. An example is shown below:
+```py
+        else:
+            await interaction.followup.send(
+                f"{interaction.user.mention} Oops, that's not the right name, try again! You entered: `{self.name.value}`",
+                allowed_mentions=discord.AllowedMentions(users=player.can_be_mentioned),
+                ephemeral=False,
+            )
+```
+
 4. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
 
 5. Restart the bot using `docker compose restart`. Once it's back up, make sure the message works by using `/admin countryballs spawn` to spawn a ball.
