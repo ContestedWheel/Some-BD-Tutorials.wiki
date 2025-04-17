@@ -19,7 +19,7 @@ All of these commands will be in a folder in this repo called [custom-commands](
 
 ![commands](https://github.com/user-attachments/assets/a581c727-16b5-47fd-abff-a961bf707f86)
 
-5. Save your changes and restart the bot using `docker compose restart`. Once the bot is back up, a new command named `/balls rarity` should come up.
+5. Save your changes and restart the bot using `docker compose restart`. Once the bot is back up, the command you added should appear.
 
 If the command doesn't show up, refresh your Discord by pressing `CTRL + R` on your keyboard (If you're on mobile, close the Discord app then open it again).
 
