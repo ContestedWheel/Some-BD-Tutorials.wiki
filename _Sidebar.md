@@ -18,6 +18,6 @@
 
 ### [Installing Ballsdex using Docker](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Installing-Ballsdex-using-Docker)
 
-### [Changing localhost port]()
+### [Changing localhost port](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Changing-localhost-port)
 
 ### [How to run eval commands on versions 2.25 and above]()
