@@ -14,6 +14,8 @@
 
 ### [Some custom commands you may like](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Some-custom-commands-you-may-like)
 
+### [Installing third party packages(https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Installing-third-party-packages) 
+
 # Other
 
 ### [Installing Ballsdex using Docker](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Installing-Ballsdex-using-Docker)
