@@ -151,6 +151,29 @@ Doing this will remove HP and attack when doing `/balls list`, difference can be
 ![before3](https://github.com/user-attachments/assets/76bd805b-e14d-4599-8ff2-5a9e45cb71dd)
 ![after3](https://github.com/user-attachments/assets/d03327b9-5908-48b5-8ea1-6e9cc9f4c057)
 
+Now open `cog.py` and scroll down to line 612. It will look like this:
+```py
+        cb_txt = (
+            countryball.description(short=True, include_emoji=True, bot=self.bot, is_trade=True)
+            + f" (`{countryball.attack_bonus:+}%/{countryball.health_bonus:+}%`)"
+        )
+```
+
+Remove the part that says `(`{countryball.attack_bonus:+}%/{countryball.health_bonus:+}%`)`
+
+It should look like this:
+```py
+        cb_txt = (
+            countryball.description(short=True, include_emoji=True, bot=self.bot, is_trade=True)
+            + f" "
+        )
+```
+
+
+> [!WARNING]  
+> Make sure you leave a blank space as seen above, or the bot will give an error. If you are afraid of accidentally not leaving the space blank, just copy and paste the `+ f" "` part.
+
+
 > [!NOTE]  
 > **Make sure to save your changes!**
 
@@ -216,7 +239,7 @@ It should look like this:
 ```
 
 > [!WARNING]  
-> Like the models.py section of this tutorial, make sure you leave a blank space as seen above, or the bot will give an error. If you are afraid of accidentally not leaving the space blank, just copy and paste the `description=f" "` part.
+> Make sure you leave a blank space as seen above, or the bot will give an error. If you are afraid of accidentally not leaving the space blank, just copy and paste the `description=f" "` part.
 
 This will remove HP and attack being shown during trades.
 
