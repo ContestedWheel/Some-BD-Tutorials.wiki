@@ -43,7 +43,7 @@ The process should exit afterwards. If it doesn't, hit `Ctrl+C`.
 
 ## 5. Configure the bot
 
-Open the new `config.yml` file with the editor of your choice. I recommend using [Visual Studio Code](https://code.visualstudio.com/) to get autocompletion and error highlighting. Once installed, you can run `code config.yml` to open VScode from your terminal (even in WSL).
+Open the new `config.yml` file with the editor of your choice. I recommend using [Visual Studio Code](https://code.visualstudio.com/) to get autocompletion and error highlighting. Once installed, you can run `code config.yml` to open VScode from your terminal.
 
 > [!NOTE]
 > In YAML files, everything after a `#` is a comment. Those lines are here to document and help you understand the possible values.
