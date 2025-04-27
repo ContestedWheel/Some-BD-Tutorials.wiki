@@ -79,7 +79,7 @@ wrongnamelist = [
 ```
 
 > [!IMPORTANT]  
-> If you want to add a new wrong name message, look at the gif I made below to help you. **Make sure you add a comma at the end of each spawn message you add, or you will get an error.**
+> If you want to add a new wrong name message, look at the gif I made below to help you. **Make sure you add a comma at the end of each wrong name message you add, or you will get an error.**
 
 
 ![spawn](https://github.com/user-attachments/assets/a3cdcedc-2b2e-4310-a86e-eff5142e7a1d)
@@ -122,7 +122,7 @@ You will also need to import random, which you can do by using
 import random
 ```
 
-You do not need to put this at the same area as where you imported the spawn message list, you can put it anywhere you like.
+You do not need to put this at the same area as where you imported the wrong name message list, you can put it anywhere you like.
 
 Then, scroll down to line 82 and replace `f"{interaction.user.mention} Wrong name!",` with `(f"{interaction.user.mention} " + (random.choice(wrongnamelist))),`
 
@@ -139,6 +139,6 @@ It should look like this:
 
 6. Save the file by pressing `CTRL + S` on your keyboard or `File > Save` on your text editor, then close it.
 
-7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin countryballs spawn` to spawn a ball.
+7. Restart the bot using `docker compose restart`. Once it's back up, make sure the wrong name messages works by using `/admin countryballs spawn` to spawn a ball.
 
 Yet again, thanks to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages, I just edited it so that you could do the same whenever you get a wrong name.
