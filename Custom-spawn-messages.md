@@ -122,13 +122,6 @@ if TYPE_CHECKING:
 log = logging.getLogger("ballsdex.packages.countryballs")
 ```
 
-You will also need to import random, which you can do by using
-```py
-import random
-```
-
-You do not need to put this at the same area as where you imported the spawn message list, you can put it anywhere you like.
-
 Then, scroll down to line 206 and replace `f"A wild {settings.collectible_name} appeared!",` with `(random.choice(spawnmsglist)),`
 
 It should look like this:
