@@ -3,6 +3,9 @@ You may notice that you cannot use the eval command when updating to Ballsdex ve
 > [!CAUTION]
 > If you re-enable the eval command, **you are responsible for what code you run.** If you run code that is malicious, that's on **you** for not checking what it does before running it. I'm not saying to be cautious of every eval you run, as most of them are safe. However, if you think that the code you are going to run is malicious, it is best **not to run it.** Double check with the [Ballsdex Developers server](https://discord.com/invite/PKKhee4fvy) to see if an eval is safe to run. It's better to be safe than sorry.
 
+> [!IMPORTANT]  
+> If you are on version 2.26.0 or above and try any eval that imports CountryBall by using `from ballsdex.packages.countryballs.countryball import CountryBall`, it will not work. This is because the spawner got reworked in 2.26.0 replacing the "CountryBall" class with "BallSpawnView" which is very different from the CountryBall class. No solution that is easy to implement has been made by anyone yet, so this part will stay until there is a solution.
+
 # Re-enabling the eval command
 
 1. Turn off your bot using `docker compose down` if you haven't already.
