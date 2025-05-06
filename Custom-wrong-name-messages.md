@@ -1,3 +1,8 @@
+> [!IMPORTANT]  
+> This tutorial is now archived because Ballsdex has made their own way to add custom wrong name messages. If you want to ditch this method of adding custom wrong name messages in favor of the official method, simply update your bot using `git pull` and then make sure to rebuild using `docker compose build`.
+
+---
+
 Some dexes even go as far to add their own custom wrong name messages, mainly [CarFigures engine](https://github.com/itsjruntime/CarFigures) based bots. In this tutorial, we will be learning how to add custom wrong name messages to our bot using Ballsdex.
 
 # One custom wrong name message
