@@ -1,3 +1,8 @@
+> [!IMPORTANT]  
+> This tutorial is now archived because Ballsdex has made their own way to add custom spawn messages. If you want to ditch this method of adding custom spawn messages in favor of the official method, simply update your bot using `git pull` and then make sure to rebuild using `docker compose build`.
+
+---
+
 You may have seen some dexes that have one custom spawn message or even multiple spawn messages. In this tutorial, we will be adding custom spawn messages in our bot. You will have the options of either sticking to one custom spawn message or having multiple random ones.
 
 ## One custom spawn message
@@ -153,19 +158,3 @@ It should look like this:
 7. Restart the bot using `docker compose restart`. Once it's back up, make sure the spawn messages works by using `/admin countryballs spawn` to spawn a ball.
 
 That is all for this tutorial. Once again, credits to [porcelainscars](https://github.com/porcelainscars) for coding the multiple spawn messages.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
