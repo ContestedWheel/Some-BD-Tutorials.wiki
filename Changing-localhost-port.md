@@ -15,9 +15,6 @@ If you are getting "Port already allocated" when creating a second dex, you will
 
 After changing the port, you will need to create a new account on that port. [Click here to be redirected to a tutorial on how to make an account if you don't know how to](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Using-the-new-admin-panel#using-local-accounts)
 
-> [!TIP]
-> You can change your port number to anything as long as its in the range of `8000-8999`. **You cannot go past port number 8999.**
-
 # I still can't get access to my new port!
 
 If you cannot get access to the new port you put, shut down the bot using `docker compose down` and do the following:
