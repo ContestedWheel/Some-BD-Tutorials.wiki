@@ -34,7 +34,7 @@ These lines are self explanatory, but just in case you don't get them:
 
 # Downloading fonts and placing them inside the code
 
-[dafont](https://www.dafont.com/) and [font.download](https://font.download/) are both websites that I personally used for getting my own fonts and had no problem with them. Give both a try and see if you like any fonts!
+[dafont](https://www.dafont.com/), [font.download](https://font.download/), and [Google Fonts](https://fonts.google.com/) are both websites that I personally used for getting my own fonts and had no problem with them. Give both a try and see if you like any fonts!
 
 It is also your choice which part of the card's font you would like to change, you do not need to replace the fonts for every part of the card.
 
