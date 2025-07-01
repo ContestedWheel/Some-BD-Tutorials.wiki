@@ -19,6 +19,8 @@
 
 ### [How to run eval commands on versions 2.25 and above](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/How-to-run-eval-commands-on-versions-2.25-and-above)
 
+### [Solutions to common config errors](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Solutions-to-common-config-errors)
+
 # Archived
 
 ### [Custom spawn messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-spawn-messages)
