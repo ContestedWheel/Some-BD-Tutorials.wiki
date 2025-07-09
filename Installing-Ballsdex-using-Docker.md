@@ -94,7 +94,7 @@ There may be other configuration values added over time, look at the comment to 
 # yaml-language-server: $schema=json-config-ref.json
 
 # paste the bot token after regenerating it here
-discord-token: INSERT_TOKEN_HERE
+discord-token: 
 
 # prefix for old-style text commands, mostly unused
 text-prefix: b.
@@ -111,7 +111,7 @@ about:
   github-link: https://github.com/laggron42/BallsDex-DiscordBot
 
   # valid invite for a Discord server
-  discord-invite: https://discord.gg/INVITE_CODE
+  discord-invite: https://discord.gg/ # replace with your own link
 
   terms-of-service: https://gist.github.com/ # replace with your own link
   privacy-policy: https://gist.github.com/ # replace with your own link
@@ -156,18 +156,15 @@ admin-command:
 
   # list of guild IDs where /admin should be registered
   guild-ids:
-    - 1049118743101452329
+    - 1170108576933625977
 
   # list of role IDs having full access to /admin
   root-role-ids:
-    - 1049119446372986921
-    - 1049119786988212296
-    - 1095015474846248970
+    - 1264109966504104009
 
   # list of role IDs having partial access to /admin
   admin-role-ids:
-    - 1073775485840003102
-    - 1073776116898218036
+    - 1264109966504104009
 
 # log channel for moderation actions
 log-channel: 
@@ -175,7 +172,7 @@ log-channel:
 # manage bot ownership
 owners:
   # if enabled and the application is under a team, all team members will be considered as owners
-  team-members-are-owners: false
+  team-members-are-owners: true
 
   # a list of IDs that must be considered owners in addition to the application/team owner
   co-owners:
@@ -187,6 +184,7 @@ admin-panel:
     # to enable Discord OAuth2 login, fill this
     # client ID of the Discord application (not the bot's user ID)
     client-id: 
+
     # client secret of the Discord application (this is not the bot token)
     client-secret: 
 
@@ -195,8 +193,7 @@ admin-panel:
 
     # this will provide some hyperlinks to the admin panel when using /admin commands
     # set to an empty string to disable those links entirely
-    # change the port number if you have a different port number in docker-compose.yml
-    url: http://localhost:8000 
+    url: 
 
 # list of packages that will be loaded
 packages:
@@ -210,11 +207,43 @@ packages:
 
 # prometheus metrics collection, leave disabled if you don't know what this is
 prometheus:
-  enabled: false
+  enabled: true
   host: "0.0.0.0"
   port: 15260
 
 spawn-manager: ballsdex.packages.countryballs.spawn.SpawnManager
+
+# sentry details, leave empty if you don't know what this is
+# https://sentry.io/ for error tracking
+sentry:
+    dsn: ""
+    environment: "production"
+
+catch:
+  # Add any number of messages to each of these categories. The bot will select a random
+  # one each time.
+  # {user} is mention. {collectible} is collectible name. {ball} is ball name, and 
+  # {collectibles} is collectible plural.
+
+  # the message that appears when a user catches a ball 
+  caught_msgs:
+    - "{user} You caught **{collectible}**!"
+
+  # the message that appears when a user gets the name wrong
+  # here and only here, you can use {wrong} to show the wrong name that was entered
+  # note that a user can put whatever they want into that field, so be careful
+  wrong_msgs:
+    # - {user} Wrong name! You put: {wrong}
+    - "{user} Wrong name!"
+
+  # the message that appears above the spawn art
+  # {user} is not available here, because who would it ping?
+  spawn_msgs:
+    - "A wild {collectible} appeared!"
+
+  # the message that appears when a user is to slow to catch a ball
+  slow_msgs:
+    - "{user} Sorry, this {collectible} was caught already!" 
 ```
 </details>
 
