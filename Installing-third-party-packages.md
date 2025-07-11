@@ -30,15 +30,13 @@ Third party packages are packages that are not officially in Ballsdex and instea
 
 5. Unzip the file you got from the Download Directory, **but do not touch it yet!**
 
-5. Open your bot folder, then go to `ballsdex/packages`. There should be multiple folders inside the directory.
+6. Open your bot folder, then go to `ballsdex/packages`. There should be multiple folders inside the directory.
 
 ![image](https://github.com/user-attachments/assets/cec4dc6b-b5e0-426a-8c1a-743dc43f0618)
 
-6. Create a new folder and name it the package you are downloading. For example, if I downloaded the battle package, I would call the folder `battle`.
+7. Drag the package folder inside the unzipped file into the `packages` folder.
 
 ![image](https://github.com/user-attachments/assets/f36dbee8-f2ac-44af-a532-b18004319fca)
-
-7. Drag all the files from the unzipped file inside the `battle` folder. Your `battle` folder should look like this now:
 
 ![image](https://github.com/user-attachments/assets/9c59b013-7214-4e15-af8c-92d0ba9d7b23)
 
