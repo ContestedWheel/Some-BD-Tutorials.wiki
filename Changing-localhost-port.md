@@ -13,4 +13,4 @@ If you are getting "Port already allocated" when creating a second dex, you will
 
 3. Save your changes and restart your bot using `docker compose restart`. If your bot has been already not running, do `docker compose up -d` instead.
 
-After changing the port, you will need to create a new account on that port. [Click here to be redirected to a tutorial on how to make an account if you don't know how to](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Using-the-new-admin-panel#using-local-accounts)
+After changing the port, you will need to create a new account on that port. [Click here to be redirected to a tutorial on how to make an account if you don't know how to.](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/wiki/Using-the-new-admin-panel#using-local-accounts) (local accounts recommended for beginners)
