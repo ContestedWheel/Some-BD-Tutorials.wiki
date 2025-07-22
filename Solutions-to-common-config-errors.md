@@ -41,3 +41,30 @@ Here are screenshots below to show you how to enter them correctly. Keep in mind
 ![Screenshot 2025-07-01 003926](https://github.com/user-attachments/assets/36072a8c-ecfb-4f1f-89af-4c962ba19ef1)
 
 There is currently a PR [(#630)](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/pull/630) on the official Ballsdex GitHub that will hopefully fix this collectible name issue so that I can remove it from this page.
+
+# Correct way to indent spawn messages
+
+```yaml
+  caught_msgs:
+    - "{user} You caught **{ball}**!"
+```
+
+```yaml
+  wrong_msgs:
+    - "{user} Wrong name!"
+```
+
+```yaml
+  caught_msgs:
+    - "{user} You caught **{ball}**!"
+```
+
+```yaml
+  spawn_msgs:
+    - "A wild {collectible} appeared!"
+```
+
+```yaml
+  slow_msgs:
+    - "{user} Sorry, this {collectible} was caught already!"
+```
