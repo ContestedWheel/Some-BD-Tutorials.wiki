@@ -22,10 +22,10 @@ SPAWN_CHANCE_RANGE = (40, 55)
 ```py
 SPAWN_CHANCE_RANGE = (0, 0)
 ```
-This will set the spawn duration to 10 minutes. 
+This will set the spawn duration to 10 minutes.
 
-> [!NOTE]  
-> I currently do not know what the 2 numbers mean so I suggest putting both numbers to zero for the least spawn time.
+> [!TIP]
+> These 2 numbers are a counter, and once the counter hits 0 it will spawn a ball. SPAWN_CHANCE_RANGE determines the range that the counter can start at. 40 messages is the minimum while 55 messages is the maximum. 
 
 4. Save your changes once you are done, and restart using `docker compose restart`. Once your bot is back up, test your new spawn duration.
 
