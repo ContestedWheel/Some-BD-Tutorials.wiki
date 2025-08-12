@@ -24,23 +24,17 @@ Here is an example of incorrect indentation:
 
 # Collectible name error
 
-If you get this very long error (full not shown, this is just a part of it):
+A while ago, you used to get a long error about localization when filling out the config. This was because people were putting capital letters or spaces for `collectible-name`, `plural-collectible-name`, and/or `players-group-cog-name`. 
 
-![458164245-cae7730c-c0be-4570-b855-4c5f54538e03](https://github.com/user-attachments/assets/b33fa723-b278-4ed1-a5dc-d722123caddf)
+This has now been fixed in the official Ballsdex repo with a PR [(#630)](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/pull/630) and spaces for `collectible-name` and `plural-collectible-name` are now allowed.
 
-It means that you entered either symbols/unknown characters or capital letters in the `collectible-name`, `plural-collectible-name`, or `players-group-cog-name`.
+<img width="618" height="259" alt="image" src="https://github.com/user-attachments/assets/addbec8c-c7e9-4f04-9227-21a10844d241" />
 
-Here are screenshots below to show you how to enter them correctly. Keep in mind that these screenshots **apply for all three**, meaning that you need to follow the same rules for `collectible-name`, `plural-collectible-name`, and `players-group-cog-name`.
+The bot will also automatically lowercase any capital letters you put in `collectible-name` and `plural-collectible-name`. However, keep in mind you **cannot put spaces or capital letters in `player-group-cog-name`** because Discord does not allow it.
 
-![Screenshot 2025-07-01 003713](https://github.com/user-attachments/assets/f8e0522f-c3c8-4ddd-8af3-ed074faebf98)
+In short, this error has been fixed by someone and we no longer need to worry about it. 
 
-![Screenshot 2025-07-01 003759](https://github.com/user-attachments/assets/83e8abdc-d406-4442-aacf-a863ea91c617)
-
-![Screenshot 2025-07-01 003841](https://github.com/user-attachments/assets/91f67462-f68d-4168-afa5-1c0752dddec8)
-
-![Screenshot 2025-07-01 003926](https://github.com/user-attachments/assets/36072a8c-ecfb-4f1f-89af-4c962ba19ef1)
-
-There is currently a PR [(#630)](https://github.com/Ballsdex-Team/BallsDex-DiscordBot/pull/630) on the official Ballsdex GitHub that will hopefully fix this collectible name issue so that I can remove it from this page.
+I will only keep this section here because the function is not released in a version yet and others are still stuck on old versions where this issue still occurs.
 
 # Correct way to indent spawn messages
 
