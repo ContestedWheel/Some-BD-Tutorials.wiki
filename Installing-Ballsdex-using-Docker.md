@@ -227,7 +227,7 @@ catch:
 
   # the message that appears when a user catches a ball 
   caught_msgs:
-    - "{user} You caught **{collectible}**!"
+    - "{user} You caught **{ball}**!"
 
   # the message that appears when a user gets the name wrong
   # here and only here, you can use {wrong} to show the wrong name that was entered
