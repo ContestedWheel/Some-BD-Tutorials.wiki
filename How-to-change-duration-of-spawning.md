@@ -1,3 +1,8 @@
+> [!IMPORTANT]  
+> This tutorial is now archived because Ballsdex has made their own way to change the duration of spawning. If you want to ditch this method of changing the spawn duration in favor of the official method, simply update your bot using `git pull` and then make sure to rebuild using `docker compose build`.
+
+---
+
 After seeing it so many times, I decided to make a proper tutorial for changing spawn duration. Now you can send this to your friends or anyone else who is curious on how to do this!
 
 > [!TIP]
