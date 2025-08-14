@@ -13,11 +13,10 @@
 
 ### [Solutions to common config errors](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Solutions-to-common-config-errors)
 
-### [How to change duration of spawning](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/How-to-change-duration-of-spawning)
-
 # Archived
 
 ### [Custom spawn messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-spawn-messages)
 
 ### [Custom wrong name messages](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/Custom-wrong-name-messages)
 
+### [How to change duration of spawning](https://github.com/ContestedWheel/Some-BD-Tutorials/wiki/How-to-change-duration-of-spawning)
