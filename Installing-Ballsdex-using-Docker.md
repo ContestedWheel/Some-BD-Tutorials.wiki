@@ -91,7 +91,7 @@ There may be other configuration values added over time, look at the comment to 
 <summary>Here's the <code>config.yml</code> file from Ballsdex if you want to compare and troubleshoot eventual issues:</summary>
 
 ```yml
-# yaml-language-server: $schema=json-config-ref.json
+# config.yml-language-server: $schema=json-config-ref.json
 
 # paste the bot token after regenerating it here
 discord-token: 
@@ -111,7 +111,7 @@ about:
   github-link: https://github.com/laggron42/BallsDex-DiscordBot
 
   # valid invite for a Discord server
-  discord-invite: https://discord.gg/ # replace with your own link
+  discord-invite: https://discord.gg/INVITE_CODE
 
   terms-of-service: https://gist.github.com/ # replace with your own link
   privacy-policy: https://gist.github.com/ # replace with your own link
@@ -156,27 +156,23 @@ admin-command:
 
   # list of guild IDs where /admin should be registered
   guild-ids:
-    - 1170108576933625977
 
   # list of role IDs having full access to /admin
   root-role-ids:
-    - 1264109966504104009
 
   # list of role IDs having partial access to /admin
   admin-role-ids:
-    - 1264109966504104009
 
 # log channel for moderation actions
-log-channel: 
+log-channel:
 
 # manage bot ownership
 owners:
   # if enabled and the application is under a team, all team members will be considered as owners
-  team-members-are-owners: true
+  team-members-are-owners: false
 
   # a list of IDs that must be considered owners in addition to the application/team owner
   co-owners:
-
 
 # Admin panel related settings
 admin-panel:
@@ -184,7 +180,6 @@ admin-panel:
     # to enable Discord OAuth2 login, fill this
     # client ID of the Discord application (not the bot's user ID)
     client-id: 
-
     # client secret of the Discord application (this is not the bot token)
     client-secret: 
 
@@ -193,7 +188,7 @@ admin-panel:
 
     # this will provide some hyperlinks to the admin panel when using /admin commands
     # set to an empty string to disable those links entirely
-    url: 
+    url: http://localhost:8000
 
 # list of packages that will be loaded
 packages:
@@ -207,9 +202,14 @@ packages:
 
 # prometheus metrics collection, leave disabled if you don't know what this is
 prometheus:
-  enabled: true
+  enabled: false
   host: "0.0.0.0"
   port: 15260
+
+# spawn chance range
+# with the default spawn manager, this is *approximately* the min/max number of minutes
+# until spawning a countryball, before processing activity
+spawn-chance-range: [40, 55]
 
 spawn-manager: ballsdex.packages.countryballs.spawn.SpawnManager
 
@@ -225,6 +225,9 @@ catch:
   # {user} is mention. {collectible} is collectible name. {ball} is ball name, and 
   # {collectibles} is collectible plural.
 
+  # the label shown on the catch button
+  catch_button_label: "Catch me!"
+
   # the message that appears when a user catches a ball 
   caught_msgs:
     - "{user} You caught **{ball}**!"
@@ -233,7 +236,6 @@ catch:
   # here and only here, you can use {wrong} to show the wrong name that was entered
   # note that a user can put whatever they want into that field, so be careful
   wrong_msgs:
-    # - {user} Wrong name! You put: {wrong}
     - "{user} Wrong name!"
 
   # the message that appears above the spawn art
@@ -243,7 +245,7 @@ catch:
 
   # the message that appears when a user is to slow to catch a ball
   slow_msgs:
-    - "{user} Sorry, this {collectible} was caught already!" 
+    - "{user} Sorry, this {collectible} was caught already!"
 ```
 </details>
 
