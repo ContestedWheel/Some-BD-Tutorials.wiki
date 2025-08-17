@@ -91,7 +91,7 @@ There may be other configuration values added over time, look at the comment to 
 <summary>Here's the <code>config.yml</code> file from Ballsdex if you want to compare and troubleshoot eventual issues:</summary>
 
 ```yml
-# config.yml-language-server: $schema=json-config-ref.json
+# yaml-language-server: $schema=json-config-ref.json
 
 # paste the bot token after regenerating it here
 discord-token: 
@@ -111,7 +111,7 @@ about:
   github-link: https://github.com/laggron42/BallsDex-DiscordBot
 
   # valid invite for a Discord server
-  discord-invite: https://discord.gg/INVITE_CODE
+  discord-invite: https://discord.gg/INVITE_CODE_HERE
 
   terms-of-service: https://gist.github.com/ # replace with your own link
   privacy-policy: https://gist.github.com/ # replace with your own link
@@ -156,12 +156,15 @@ admin-command:
 
   # list of guild IDs where /admin should be registered
   guild-ids:
+    - 1049118743101452329
 
   # list of role IDs having full access to /admin
   root-role-ids:
+    - 1078701108500897923
 
   # list of role IDs having partial access to /admin
   admin-role-ids:
+    - 1078701108500897923
 
 # log channel for moderation actions
 log-channel:
@@ -173,6 +176,8 @@ owners:
 
   # a list of IDs that must be considered owners in addition to the application/team owner
   co-owners:
+   - 1029173167115218954
+
 
 # Admin panel related settings
 admin-panel:
@@ -192,6 +197,7 @@ admin-panel:
 
 # list of packages that will be loaded
 packages:
+  - ballsdex.packages.dexscript
   - ballsdex.packages.admin
   - ballsdex.packages.balls
   - ballsdex.packages.config
@@ -204,12 +210,12 @@ packages:
 prometheus:
   enabled: false
   host: "0.0.0.0"
-  port: 15260
+  port: 15260 
 
 # spawn chance range
 # with the default spawn manager, this is *approximately* the min/max number of minutes
 # until spawning a countryball, before processing activity
-spawn-chance-range: [40, 55]
+spawn-chance-range: [40, 55] 
 
 spawn-manager: ballsdex.packages.countryballs.spawn.SpawnManager
 
@@ -236,12 +242,13 @@ catch:
   # here and only here, you can use {wrong} to show the wrong name that was entered
   # note that a user can put whatever they want into that field, so be careful
   wrong_msgs:
+    # - {user} Wrong name! You put: {wrong}
     - "{user} Wrong name!"
 
   # the message that appears above the spawn art
   # {user} is not available here, because who would it ping?
   spawn_msgs:
-    - "A wild {collectible} appeared!"
+    - "A wild {collectible} has appeared!"
 
   # the message that appears when a user is to slow to catch a ball
   slow_msgs:
