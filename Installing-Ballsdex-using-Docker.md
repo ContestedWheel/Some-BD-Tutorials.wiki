@@ -87,6 +87,9 @@ Open the new `config.yml` file with the editor of your choice. I recommend using
 
 There may be other configuration values added over time, look at the comment to understand what they do. If an option is unclear to you, you should leave it to its default value.
 
+> [!TIP]
+> Author of the wiki here, you also have the option to use the [config filler website](https://ballsdex-config.pages.dev/) if you are a beginner and don't know what to do.
+
 <details>
 <summary>Here's the <code>config.yml</code> file from Ballsdex if you want to compare and troubleshoot eventual issues:</summary>
 
