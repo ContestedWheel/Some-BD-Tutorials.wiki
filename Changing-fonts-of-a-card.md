@@ -39,7 +39,7 @@ These lines are self explanatory, but just in case you don't get them:
 It is also your choice which part of the card's font you would like to change, you do not need to replace the fonts for every part of the card.
 
 > [!TIP]
-> If you already know the name of the font you want, just simply Google it up and see if you can download it.
+> If you already know the name of the font you want, just simply search the name of it and see if you can download it.
 
 After finding and downloading a font you like, put the font file in the `src` folder located in the `image_generator` folder.
 
